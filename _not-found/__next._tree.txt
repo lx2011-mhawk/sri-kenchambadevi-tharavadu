@@ -1,0 +1,5 @@
+:HL["/sri-kenchambadevi-tharavadu/_next/static/chunks/4542wzkim9qdi.css","style"]
+:HL["/sri-kenchambadevi-tharavadu/_next/static/chunks/2rxi07_iji-ln.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"cEpk8qYAR7q-V4cUNSjYX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
