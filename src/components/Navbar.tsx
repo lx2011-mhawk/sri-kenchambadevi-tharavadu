@@ -92,17 +92,17 @@ export function Navbar() {
             </div>
 
             {/* Center Emblem */}
-            <div className="flex justify-center px-2 shrink-0">
+            <div className="flex justify-center px-3 shrink-0 relative">
               <Link
                 href="/"
                 aria-label={t(TRUST_INFO.shortName)}
                 className="group flex items-center"
               >
                 <div
-                  className={`relative transition-all duration-300 transform group-hover:scale-105 rounded-full shadow-lg overflow-hidden bg-[#fffbf0] border-2 border-[var(--color-gold)] ${
+                  className={`relative transition-all duration-300 transform group-hover:scale-105 rounded-full shadow-2xl overflow-hidden bg-[#faf4dc] border-2 border-[var(--color-gold)] p-0.5 ${
                     isSolid
-                      ? "h-12 w-12"
-                      : "h-14 w-14 xl:h-16 xl:w-16 ring-4 ring-black/15"
+                      ? "h-14 w-14 -my-1.5 shadow-lg"
+                      : "h-20 w-20 xl:h-24 xl:w-24 -my-5 xl:-my-6 ring-4 ring-black/25"
                   }`}
                 >
                   <MediaSlot
@@ -111,8 +111,8 @@ export function Navbar() {
                     variant="crest"
                     priority
                     compact
-                    className="object-contain bg-[#fffbf0]"
-                    sizes="64px"
+                    className="object-contain bg-[#faf4dc]"
+                    sizes="(min-width: 1280px) 96px, 80px"
                   />
                 </div>
               </Link>
@@ -167,20 +167,20 @@ export function Navbar() {
           </nav>
 
           {/* Mobile & Tablet Header (< 1024px): Clean Brand + Quick Language + Menu */}
-          <div className="flex items-center justify-between gap-3 lg:hidden h-12">
+          <div className="flex items-center justify-between gap-3 lg:hidden h-14">
             <Link
               href="/"
               className="flex items-center gap-2.5 min-w-0 group"
             >
-              <div className="relative h-10 w-10 sm:h-11 sm:w-11 rounded-full overflow-hidden border-2 border-[var(--color-gold)] bg-[#fffbf0] shadow-md shrink-0">
+              <div className="relative h-12 w-12 sm:h-13 sm:w-13 rounded-full overflow-hidden border-2 border-[var(--color-gold)] bg-[#faf4dc] p-0.5 shadow-md shrink-0">
                 <MediaSlot
                   src={BRAND_IMAGES.crestLogo}
                   alt="Koojugodu Kattemane Logo"
                   variant="crest"
                   priority
                   compact
-                  className="object-contain bg-[#fffbf0]"
-                  sizes="44px"
+                  className="object-contain bg-[#faf4dc]"
+                  sizes="52px"
                 />
               </div>
               <div className="min-w-0 leading-tight">

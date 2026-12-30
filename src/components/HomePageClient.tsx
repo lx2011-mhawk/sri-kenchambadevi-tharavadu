@@ -52,7 +52,7 @@ export function HomePageClient() {
   return (
     <>
       {/* 1. HERO SECTION WITH RESPONSIVE CINEMATIC VIDEO (PC FULLSCREEN + MOBILE FULL-FRAME) */}
-      <section className="relative bg-gradient-to-b from-[#160d09] via-[#1c100a] to-[#120b07] pt-[76px] pb-10 px-3 sm:px-6 md:p-0 md:h-[100svh] md:min-h-[620px] md:max-h-[960px] flex flex-col md:justify-end overflow-hidden">
+      <section className="relative bg-gradient-to-b from-[#160d09] via-[#1c100a] to-[#120b07] pt-[84px] pb-10 px-3 sm:px-6 md:p-0 md:h-[100svh] md:min-h-[620px] md:max-h-[960px] flex flex-col md:justify-end overflow-hidden">
         {/* Video Viewport: crisp 16:9 widescreen frame on mobile, edge-to-edge fullscreen on PC */}
         <div className="relative w-full aspect-video rounded-2xl overflow-hidden shadow-2xl border border-white/15 bg-black md:border-0 md:rounded-none md:shadow-none md:aspect-auto md:absolute md:inset-0 md:h-full md:w-full">
           <video
@@ -172,6 +172,72 @@ export function HomePageClient() {
                   <Volume2 className="w-4 h-4" />
                 )}
               </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 1B. DOMINANT THARAVADU SACRED CREST SHOWCASE SECTION */}
+      <section
+        aria-label={t(TRUST_INFO.trustName)}
+        className="relative py-14 sm:py-16 md:py-20 px-4 sm:px-8 lg:px-16 bg-gradient-to-b from-[#fff7e2] via-[#fffbf0] to-white border-b border-[var(--color-gold)]/25 overflow-hidden"
+      >
+        <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-[auto_1fr] gap-8 sm:gap-10 lg:gap-16 items-center">
+          {/* Dominant Big Emblem Medallion */}
+          <div className="relative flex justify-center">
+            <div
+              aria-hidden="true"
+              className="absolute inset-4 rounded-full bg-[var(--color-gold)]/20 blur-2xl pointer-events-none"
+            />
+            <div className="relative w-64 h-64 sm:w-80 sm:h-80 md:w-[340px] md:h-[340px] lg:w-[380px] lg:h-[380px] rounded-full overflow-hidden bg-[#faf4dc] border-4 border-[var(--color-gold)] shadow-[0_24px_65px_-12px_rgba(127,29,29,0.28)] ring-8 ring-[var(--color-saffron)]/10 p-1.5">
+              <MediaSlot
+                src={BRAND_IMAGES.crestLogo}
+                alt="Koojugodu Kattemane Tharavadu Trust (Regd.) Sri Kenchambadevi Sacred Emblem"
+                variant="crest"
+                priority
+                className="object-contain bg-[#faf4dc]"
+                sizes="(max-width: 640px) 256px, (max-width: 1024px) 340px, 380px"
+              />
+            </div>
+          </div>
+
+          {/* Trust Seal Identity & Quick Heritage Navigation */}
+          <div className="flex flex-col items-center lg:items-start text-center lg:text-left space-y-4">
+            <span className="inline-flex items-center px-4 py-1.5 rounded-full bg-[var(--color-deep-red)]/10 border border-[var(--color-deep-red)]/20 text-[var(--color-deep-red)] text-xs sm:text-sm font-bold uppercase tracking-[0.2em]">
+              {t(TRUST_INFO.kuladevataLine)}
+            </span>
+
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[2.65rem] font-serif font-bold text-[var(--color-text-dark)] leading-tight">
+              {t(TRUST_INFO.trustName)}
+            </h2>
+
+            <div className="w-24 h-1 bg-[var(--color-saffron)] rounded-full" />
+
+            <p className="text-sm sm:text-base md:text-lg text-gray-700 leading-relaxed max-w-2xl">
+              {t(TRUST_INFO.sringeriLineage)}
+            </p>
+
+            <p className="text-xs sm:text-sm font-semibold text-[var(--color-deep-red)] tracking-wide">
+              {t(TRUST_INFO.address)}
+            </p>
+
+            <div className="pt-2 flex flex-col sm:flex-row flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-4 w-full sm:w-auto">
+              <Link
+                href="/organizer"
+                className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 rounded-lg bg-[var(--color-saffron)] text-white hover:bg-[var(--color-saffron-light)] text-xs sm:text-sm font-semibold uppercase tracking-wider shadow-md hover:shadow-lg transition-all"
+              >
+                {lang === "en"
+                  ? "Trust & House Families"
+                  : "ಟ್ರಸ್ಟ್ ಮತ್ತು ಮನೆ ಕುಟುಂಬಗಳು"}
+              </Link>
+              <Link
+                href="/history"
+                className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 rounded-lg border-2 border-[var(--color-deep-red)] text-[var(--color-deep-red)] hover:bg-[var(--color-deep-red)] hover:text-white text-xs sm:text-sm font-semibold uppercase tracking-wider transition-all"
+              >
+                {lang === "en"
+                  ? "Ancestral Lineage"
+                  : "ತರವಾಡು ವಂಶ ಪರಂಪರೆ"}
+              </Link>
             </div>
           </div>
         </div>

@@ -50,15 +50,15 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-12">
           {/* Column 1: Brand & Mission */}
           <div className="md:col-span-4 flex flex-col items-center md:items-start text-center md:text-left space-y-4">
-            <div className="flex flex-col sm:flex-row items-center gap-3 text-[var(--color-saffron)]">
-              <div className="relative w-12 h-12 rounded-full overflow-hidden border-2 border-[var(--color-gold)] shrink-0">
+            <div className="flex flex-col sm:flex-row items-center gap-3.5 text-[var(--color-saffron)]">
+              <div className="relative w-16 h-16 sm:w-20 sm:h-20 rounded-full overflow-hidden border-2 border-[var(--color-gold)] bg-[#faf4dc] p-0.5 shadow-md shrink-0">
                 <MediaSlot
                   src={BRAND_IMAGES.crestLogo}
                   alt="Koojugodu Kattemane Crest"
                   variant="crest"
                   compact
-                  className="object-contain bg-[#fffbf0]"
-                  sizes="48px"
+                  className="object-contain bg-[#faf4dc]"
+                  sizes="80px"
                 />
               </div>
               <span className="font-serif font-bold text-base text-[var(--color-text-dark)] leading-snug">
